@@ -13,7 +13,7 @@ state management. Terraform outputs the instance’s public and private IP addre
 - Deploys the Infinite Loop website template.
 - Stores Terraform state remotely in Amazon S3.
 - Outputs the EC2 instance ID, public IP, and private IP.
-- 
+  
 ## Technologies Used
 - Terraform
 - Amazon Web Services (AWS)
