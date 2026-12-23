@@ -1,0 +1,16 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+crash.log
+crash.*.log
+# SSH private keys
+BirdKey
+test_key
+*.pem
+
+# Local output
+private_ip.txt
+backend.tf
